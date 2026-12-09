@@ -46,5 +46,5 @@ Let's connect and build something awesome together!
 "Great things are done by a series of small things brought together." – Vincent van Gogh
 
 <p align="center">
-⭐️ From <a href="https://github.com/YOUR_USERNAME">YOUR_USERNAME</a> with ❤️
+⭐️ From <a href="https://github.com/YOUR_USERNAME">AshishRai</a> with ❤️
 </p>
