@@ -1,4 +1,4 @@
-👋 Hey, I'm [Your Name]!
+👋 Hey, I'm [Ashish Rai]!
 💻 Developer | 🚀 Tech Enthusiast | 🌱 Lifelong Learner
 
 Welcome to my GitHub profile! I'm passionate about building creative solutions, exploring new technologies, and turning ideas into reality through code.
@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I'm passionate about building creative solutions, 
 🌱 Always learning and exploring new technologies.
 💡 Interested in software development, problem-solving, and innovation.
 🤝 Open to collaborating on interesting projects.
-📫 Reach me at: [your-email@example.com]
+📫 Reach me at: [ashish5119702@gmail.com]
 🛠️ Tech Stack & Tools
 
 Technologies and tools I work with:
